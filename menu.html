@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu - QuickBite</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <i class="bi bi-lightning-charge-fill"></i> QuickBite
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="menu.html">Menu</a></li>
+                    <li class="nav-item"><a class="nav-link" href="restaurants.html">Restaurants</a></li>
+                    <li class="nav-item"><a class="nav-link" href="reviews.html">Reviews</a></li>
+                    <li class="nav-item"><a class="nav-link btn btn-warning ms-2" href="login.html">Login</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Menu Header -->
+    <section class="hero-section py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-8">
+                    <h1 class="display-4 fw-bold mb-3">Our Menu</h1>
+                    <p class="lead">Explore our delicious collection of dishes from various cuisines</p>
+                </div>
+                <div class="col-md-4">
+                    <input type="text" class="form-control form-control-lg" id="searchInput" placeholder="Search dishes...">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Filter Section -->
+    <section class="bg-light py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <h5 class="mb-3">Filter by Category:</h5>
+                    <div class="btn-group flex-wrap" role="group">
+                        <button type="button" class="btn btn-outline-danger" onclick="filterCategory('all')">All</button>
+                        <button type="button" class="btn btn-outline-danger" onclick="filterCategory('pizza')">Pizza</button>
+                        <button type="button" class="btn btn-outline-danger" onclick="filterCategory('burger')">Burgers</button>
+                        <button type="button" class="btn btn-outline-danger" onclick="filterCategory('indian')">Indian</button>
+                        <button type="button" class="btn btn-outline-danger" onclick="filterCategory('asian')">Asian</button>
+                        <button type="button" class="btn btn-outline-danger" onclick="filterCategory('dessert')">Desserts</button>
+                        <button type="button" class="btn btn-outline-danger" onclick="filterCategory('drinks')">Drinks</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Items -->
+    <section class="menu-section py-5">
+        <div class="container">
+            <div class="row g-4" id="menuItems">
+                <!-- Pizza Category -->
+                <div class="col-md-6 col-lg-4 dish-item" data-category="pizza">
+                    <div class="dish-card">
+                        <div class="dish-image">
+                            <img src="https://via.placeholder.com/300x200/FF8C42/FFFFFF?text=Margherita+Pizza" alt="Margherita Pizza">
+                            <span class="badge bg-success position-absolute">Popular</span>
+                        </div>
+                        <div class="dish-info p-3">
+                            <h5>Margherita Pizza</h5>
+                            <p class="text-muted small">Fresh tomato, mozzarella, and basil</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="h5 mb-0">₹299</span>
+                                <button class="btn btn-sm btn-danger" onclick="addToCart('Margherita Pizza', 299)"><i class="bi bi-cart-plus"></i> Add</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 dish-item" data-category="pizza">
+                    <div class="dish-card">
+                        <div class="dish-image">
+                            <img src="https://via.placeholder.com/300x200/FF8C42/FFFFFF?text=Pepperoni+Pizza" alt="Pepperoni Pizza">
+                            <span class="badge bg-warning position-absolute">Trending</span>
+                        </div>
+                        <div class="dish-info p-3">
+                            <h5>Pepperoni Pizza</h5>
+                            <p class="text-muted small">Loaded with pepperoni slices and cheese</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="h5 mb-0">₹349</span>
+                                <button class="btn btn-sm btn-danger" onclick="addToCart('Pepperoni Pizza', 349)"><i class="bi bi-cart-plus"></i> Add</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 dish-item" data-category="pizza">
+                    <div class="dish-card">
+                        <div class="dish-image">
+                            <img src="https://via.placeholder.com/300x200/FF8C42/FFFFFF?text=BBQ+Chicken+Pizza" alt="BBQ Chicken Pizza">
+                            <span class="badge bg-danger position-absolute">Best Seller</span>
+                        </div>
+                        <div class="dish-info p-3">
+                            <h5>BBQ Chicken Pizza</h5>
+                            <p class="text-muted small">Grilled chicken with BBQ sauce and onions</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="h5 mb-0">₹399</span>
+                                <button class="btn btn-sm btn-danger" onclick="addToCart('BBQ Chicken Pizza', 399)"><i class="bi bi-cart-plus"></i> Add</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Burger Category -->
+                <div class="col-md-6 col-lg-4 dish-item" data-category="burger">
+                    <div class="dish-card">
+                        <div class="dish-image">
+                            <img src="https://via.placeholder.com/300x200/FF6B6B/FFFFFF?text=Beef+Burger" alt="Beef Burger">
+                            <span class="badge bg-info position-absolute">New</span>
+                        </div>
+                        <div class="dish-info p-3">
+                            <h5>Classic Beef Burger</h5>
+                            <p class="text-muted small">Juicy beef patty with lettuce and tomato</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="h5 mb-0">₹249</span>
+                                <button class="btn btn-sm btn-danger" onclick="addToCart('Classic Beef Burger', 249)"><i class="bi bi-cart-plus"></i> Add</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 dish-item" data-category="burger">
+                    <div class="dish-card">
+                        <div class="dish-image">
+                            <img src="https://via.placeholder.com/300x200/FF6B6B/FFFFFF?text=Chicken+Burger" alt="Chicken Burger">
+                            <span class="badge bg-success position-absolute">Popular</span>
+                        </div>
+                        <div class="dish-info p-3">
+                            <h5>Spicy Chicken Burger</h5>
+                            <p class="text-muted small">Crispy chicken with spicy mayo and pickles</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="h5 mb-0">₹229</span>
+                                <button class="btn btn-sm btn-danger" onclick="addToCart('Spicy Chicken Burger', 229)"><i class="bi bi-cart-plus"></i> Add</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 dish-item" data-category="burger">
+                    <div class="dish-card">
+                        <div class="dish-image">
+                            <img src="https://via.placeholder.com/300x200/FF6B6B/FFFFFF?text=Double+Burger" alt="Double Burger">
+                            <span class="badge bg-warning position-absolute">Trending</span>
+                        </div>
+                        <div class="dish-info p-3">
+                            <h5>Double Cheese Burger</h5>
+                            <p class="text-muted small">Two beef patties with double cheese</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="h5 mb-0">₹289</span>
+                                <button class="btn btn-sm btn-danger" onclick="addToCart('Double Cheese Burger', 289)"><i class="bi bi-cart-plus"></i> Add</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Indian Category -->
+                <div class="col-md-6 col-lg-4 dish-item" data-category="indian">
+                    <div class="dish-card">
+                        <div class="dish-image">
+                            <img src="https://via.placeholder.com/300x200/FFB347/FFFFFF?text=Biryani" alt="Biryani">
+                            <span class="badge bg-danger position-absolute">Best Seller</span>
+                        </div>
+                        <div class="dish-info p-3">
+                            <h5>Spicy Chicken Biryani</h5>
+                            <p class="text-muted small">Fragrant rice with tender chicken</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="h5 mb-0">₹299</span>
+                                <button class="btn btn-sm btn-danger" onclick="addToCart('Spicy Chicken Biryani', 299)"><i class="bi bi-cart-plus"></i> Add</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 dish-item" data-category="indian">
+                    <div class="dish-card">
+                        <div class="dish-image">
+                            <img src="https://via.placeholder.com/300x200/FFB347/FFFFFF?text=Dosa" alt="Dosa">
+                            <span class="badge bg-success position-absolute">Popular</span>
+                        </div>
+                        <div class="dish-info p-3">
+                            <h5>Masala Dosa</h5>
+                            <p class="text-muted small">Crispy dosa with spiced potato filling</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="h5 mb-0">₹179</span>
+                                <button class="btn btn-sm btn-danger" onclick="addToCart('Masala Dosa', 179)"><i class="bi bi-cart-plus"></i> Add</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 dish-item" data-category="indian">
+                    <div class="dish-card">
+                        <div class="dish-image">
+                            <img src="https://via.placeholder.com/300x200/FFB347/FFFFFF?text=Butter+Chicken" alt="Butter Chicken">
+                            <span class="badge bg-warning position-absolute">Trending</span>
+                        </div>
+                        <div class="dish-info p-3">
+                            <h5>Butter Chicken</h5>
+                            <p class="text-muted small">Creamy tomato sauce with tender chicken</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="h5 mb-0">₹329</span>
+                                <button class="btn btn-sm btn-danger" onclick="addToCart('Butter Chicken', 329)"><i class="bi bi-cart-plus"></i> Add</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Asian Category -->
+                <div class="col-md-6 col-lg-4 dish-item" data-category="asian">
+                    <div class="dish-card">
+                        <div class="dish-image">
+                            <img src="https://via.placeholder.com/300x200/FF69B4/FFFFFF?text=Pad+Thai" alt="Pad Thai">
+                            <span class="badge bg-success position-absolute">Popular</span>
+                        </div>
+                        <div class="dish-info p-3">
+                            <h5>Pad Thai Noodles</h5>
+                            <p class="text-muted small">Stir-fried noodles with vegetables and sauce</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="h5 mb-0">₹229</span>
+                                <button class="btn btn-sm btn-danger" onclick="addToCart('Pad Thai Noodles', 229)"><i class="bi bi-cart-plus"></i> Add</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 dish-item" data-category="asian">
+                    <div class="dish-card">
+                        <div class="dish-image">
+                            <img src="https://via.placeholder.com/300x200/FF69B4/FFFFFF?text=Ramen" alt="Ramen">
+                            <span class="badge bg-warning position-absolute">Trending</span>
+                        </div>
+                        <div class="dish-info p-3">
+                            <h5>Spicy Ramen</h5>
+                            <p class="text-muted small">Japanese noodles in spicy broth with toppings</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="h5 mb-0">₹249</span>
+                                <button class="btn btn-sm btn-danger" onclick="addToCart('Spicy Ramen', 249)"><i class="bi bi-cart-plus"></i> Add</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 dish-item" data-category="asian">
+                    <div class="dish-card">
+                        <div class="dish-image">
+                            <img src="https://via.placeholder.com/300x200/FF69B4/FFFFFF?text=Spring+Rolls" alt="Spring Rolls">
+                            <span class="badge bg-info position-absolute">New</span>
+                        </div>
+                        <div class="dish-info p-3">
+                            <h5>Crispy Spring Rolls</h5>
+                            <p class="text-muted small">Vegetable spring rolls with dipping sauce</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="h5 mb-0">₹159</span>
+                                <button class="btn btn-sm btn-danger" onclick="addToCart('Crispy Spring Rolls', 159)"><i class="bi bi-cart-plus"></i> Add</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dessert Category -->
+                <div class="col-md-6 col-lg-4 dish-item" data-category="dessert">
+                    <div class="dish-card">
+                        <div class="dish-image">
+                            <img src="https://via.placeholder.com/300x200/FF8C94/FFFFFF?text=Chocolate+Cake" alt="Chocolate Cake">
+                            <span class="badge bg-danger position-absolute">Best Seller</span>
+                        </div>
+                        <div class="dish-info p-3">
+                            <h5>Chocolate Lava Cake</h5>
+                            <p class="text-muted small">Warm cake with melted chocolate center</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="h5 mb-0">₹199</span>
+                                <button class="btn btn-sm btn-danger" onclick="addToCart('Chocolate Lava Cake', 199)"><i class="bi bi-cart-plus"></i> Add</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 dish-item" data-category="dessert">
+                    <div class="dish-card">
+                        <div class="dish-image">
+                            <img src="https://via.placeholder.com/300x200/FF8C94/FFFFFF?text=Cheesecake" alt="Cheesecake">
+                            <span class="badge bg-success position-absolute">Popular</span>
+                        </div>
+                        <div class="dish-info p-3">
+                            <h5>New York Cheesecake</h5>
+                            <p class="text-muted small">Creamy cheesecake with berry topping</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="h5 mb-0">₹229</span>
+                                <button class="btn btn-sm btn-danger" onclick="addToCart('New York Cheesecake', 229)"><i class="bi bi-cart-plus"></i> Add</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 dish-item" data-category="dessert">
+                    <div class="dish-card">
+                        <div class="dish-image">
+                            <img src="https://via.placeholder.com/300x200/FF8C94/FFFFFF?text=Brownie" alt="Brownie">
+                            <span class="badge bg-warning position-absolute">Trending</span>
+                        </div>
+                        <div class="dish-info p-3">
+                            <h5>Fudgy Brownie</h5>
+                            <p class="text-muted small">Rich chocolate brownie with nuts</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="h5 mb-0">₹169</span>
+                                <button class="btn btn-sm btn-danger" onclick="addToCart('Fudgy Brownie', 169)"><i class="bi bi-cart-plus"></i> Add</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Drinks Category -->
+                <div class="col-md-6 col-lg-4 dish-item" data-category="drinks">
+                    <div class="dish-card">
+                        <div class="dish-image">
+                            <img src="https://via.placeholder.com/300x200/87CEEB/FFFFFF?text=Mango+Shake" alt="Mango Shake">
+                            <span class="badge bg-success position-absolute">Popular</span>
+                        </div>
+                        <div class="dish-info p-3">
+                            <h5>Mango Smoothie</h5>
+                            <p class="text-muted small">Fresh mango with yogurt and ice cream</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="h5 mb-0">₹129</span>
+                                <button class="btn btn-sm btn-danger" onclick="addToCart('Mango Smoothie', 129)"><i class="bi bi-cart-plus"></i> Add</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 dish-item" data-category="drinks">
+                    <div class="dish-card">
+                        <div class="dish-image">
+                            <img src="https://via.placeholder.com/300x200/87CEEB/FFFFFF?text=Iced+Coffee" alt="Iced Coffee">
+                            <span class="badge bg-warning position-absolute">Trending</span>
+                        </div>
+                        <div class="dish-info p-3">
+                            <h5>Iced Coffee</h5>
+                            <p class="text-muted small">Cold brew coffee with ice and cream</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="h5 mb-0">₹99</span>
+                                <button class="btn btn-sm btn-danger" onclick="addToCart('Iced Coffee', 99)"><i class="bi bi-cart-plus"></i> Add</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 dish-item" data-category="drinks">
+                    <div class="dish-card">
+                        <div class="dish-image">
+                            <img src="https://via.placeholder.com/300x200/87CEEB/FFFFFF?text=Watermelon+Juice" alt="Watermelon Juice">
+                            <span class="badge bg-info position-absolute">New</span>
+                        </div>
+                        <div class="dish-info p-3">
+                            <h5>Watermelon Juice</h5>
+                            <p class="text-muted small">Fresh watermelon juice with ice</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="h5 mb-0">₹89</span>
+                                <button class="btn btn-sm btn-danger" onclick="addToCart('Watermelon Juice', 89)"><i class="bi bi-cart-plus"></i> Add</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row mb-4">
+                <div class="col-md-3 mb-4">
+                    <h5 class="mb-3"><i class="bi bi-lightning-charge-fill"></i> QuickBite</h5>
+                    <p>Your favorite food delivery app. Order now and enjoy delicious meals!</p>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <h5 class="mb-3">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="text-white-50">Home</a></li>
+                        <li><a href="menu.html" class="text-white-50">Menu</a></li>
+                        <li><a href="restaurants.html" class="text-white-50">Restaurants</a></li>
+                        <li><a href="reviews.html" class="text-white-50">Reviews</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <h5 class="mb-3">Account</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="login.html" class="text-white-50">Login</a></li>
+                        <li><a href="signup.html" class="text-white-50">Sign Up</a></li>
+                        <li><a href="#" class="text-white-50">Profile</a></li>
+                        <li><a href="#" class="text-white-50">Orders</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <h5 class="mb-3">Follow Us</h5>
+                    <div class="social-icons">
+                        <a href="#" class="text-white-50 me-3"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="text-white-50 me-3"><i class="bi bi-twitter"></i></a>
+                        <a href="#" class="text-white-50 me-3"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="text-white-50"><i class="bi bi-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr>
+            <div class="row">
+                <div class="col-md-6">
+                    <p class="text-white-50">&copy; 2025 QuickBite. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-end">
+                    <a href="#" class="text-white-50 me-3">Privacy Policy</a>
+                    <a href="#" class="text-white-50">Terms & Conditions</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+    <script>
+        // Filter functionality
+        function filterCategory(category) {
+            const items = document.querySelectorAll('.dish-item');
+            items.forEach(item => {
+                if (category === 'all' || item.getAttribute('data-category') === category) {
+                    item.style.display = 'block';
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+        }
+
+        // Search functionality
+        document.getElementById('searchInput').addEventListener('keyup', function() {
+            const searchTerm = this.value.toLowerCase();
+            const items = document.querySelectorAll('.dish-item');
+            items.forEach(item => {
+                const dishName = item.querySelector('h5').textContent.toLowerCase();
+                const dishDesc = item.querySelector('.text-muted').textContent.toLowerCase();
+                if (dishName.includes(searchTerm) || dishDesc.includes(searchTerm)) {
+                    item.style.display = 'block';
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+        });
+    </script>
+</body>
+</html>

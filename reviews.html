@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reviews - QuickBite</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <i class="bi bi-lightning-charge-fill"></i> QuickBite
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="menu.html">Menu</a></li>
+                    <li class="nav-item"><a class="nav-link" href="restaurants.html">Restaurants</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="reviews.html">Reviews</a></li>
+                    <li class="nav-item"><a class="nav-link btn btn-warning ms-2" href="login.html">Login</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Reviews Header -->
+    <section class="hero-section py-5">
+        <div class="container">
+            <h1 class="display-4 fw-bold mb-3">Customer Reviews</h1>
+            <p class="lead">See what our happy customers have to say about QuickBite</p>
+        </div>
+    </section>
+
+    <!-- Overall Rating Section -->
+    <section class="bg-light py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 text-center">
+                    <h2 style="font-size: 4rem; color: #DC3545;">4.8</h2>
+                    <div class="stars mb-3">
+                        <i class="bi bi-star-fill text-warning"></i>
+                        <i class="bi bi-star-fill text-warning"></i>
+                        <i class="bi bi-star-fill text-warning"></i>
+                        <i class="bi bi-star-fill text-warning"></i>
+                        <i class="bi bi-star-fill text-warning"></i>
+                    </div>
+                    <p class="text-muted">Based on 2,450 reviews</p>
+                </div>
+                <div class="col-md-8">
+                    <div class="rating-breakdown">
+                        <div class="d-flex align-items-center mb-3">
+                            <span class="me-2">5 <i class="bi bi-star-fill text-warning"></i></span>
+                            <div class="progress flex-grow-1 me-2">
+                                <div class="progress-bar bg-warning" style="width: 70%"></div>
+                            </div>
+                            <span class="text-muted">70%</span>
+                        </div>
+                        <div class="d-flex align-items-center mb-3">
+                            <span class="me-2">4 <i class="bi bi-star-fill text-warning"></i></span>
+                            <div class="progress flex-grow-1 me-2">
+                                <div class="progress-bar bg-warning" style="width: 20%"></div>
+                            </div>
+                            <span class="text-muted">20%</span>
+                        </div>
+                        <div class="d-flex align-items-center mb-3">
+                            <span class="me-2">3 <i class="bi bi-star-fill text-warning"></i></span>
+                            <div class="progress flex-grow-1 me-2">
+                                <div class="progress-bar bg-warning" style="width: 7%"></div>
+                            </div>
+                            <span class="text-muted">7%</span>
+                        </div>
+                        <div class="d-flex align-items-center mb-3">
+                            <span class="me-2">2 <i class="bi bi-star-fill text-warning"></i></span>
+                            <div class="progress flex-grow-1 me-2">
+                                <div class="progress-bar bg-warning" style="width: 2%"></div>
+                            </div>
+                            <span class="text-muted">2%</span>
+                        </div>
+                        <div class="d-flex align-items-center">
+                            <span class="me-2">1 <i class="bi bi-star-fill text-warning"></i></span>
+                            <div class="progress flex-grow-1 me-2">
+                                <div class="progress-bar bg-warning" style="width: 1%"></div>
+                            </div>
+                            <span class="text-muted">1%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews List -->
+    <section class="reviews-section py-5">
+        <div class="container">
+            <h2 class="mb-5">Latest Reviews</h2>
+            <div class="row g-4">
+                <!-- Review 1 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="review-card p-4">
+                        <div class="d-flex justify-content-between align-items-start mb-3">
+                            <div>
+                                <h6 class="mb-1">Rahul Kumar</h6>
+                                <p class="text-muted small">Software Developer</p>
+                            </div>
+                            <span class="badge bg-success">Verified</span>
+                        </div>
+                        <div class="stars mb-3">
+                            <i class="bi bi-star-fill text-warning"></i>
+                            <i class="bi bi-star-fill text-warning"></i>
+                            <i class="bi bi-star-fill text-warning"></i>
+                            <i class="bi bi-star-fill text-warning"></i>
+                            <i class="bi bi-star-fill text-warning"></i>
+                        </div>
+                        <p class="review-text">"The pizza was absolutely delicious! Crispy, hot, and delivered within 30 minutes. Highly recommended!"</p>
+                        <p class="text-muted small">Ordered: Pizza Palace • Dec 7, 2025</p>
+                    </div>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="review-card p-4">
+                        <div class="d-flex justify-content-between align-items-start mb-3">
+                            <div>
+                                <h6 class="mb-1">Priya Singh</h6>
+                                <p class="text-muted small">Marketing Manager</p>
+                            </div>
+                            <span class="badge bg-success">Verified</span>
+                        </div>
+                        <div class="stars mb-3">
+                            <i class="bi bi-star-fill text-warning"></i>
+                            <i class="bi bi-star-fill text-warning"></i>
+                            <i class="bi bi-star-fill text-warning"></i>
+                            <i class="bi bi-star-fill text-warning"></i>
+                            <i class="bi bi-star-fill text-warning"></i>
+                        </div>
+                        <p class="review-text">"Best burger experience ever! The meat was juicy, fresh toppings, and perfect delivery. Will order again!"</p>
+                        <p class="text-muted small">Ordered: Burger Barn • Dec 6, 2025</p>
+                    </div>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="review-card p-4">
+                        <div class="d-flex justify-content-between align-items-start mb-3">
+                            <div>
+                                <h6 class="mb-1">Arun Patel</h6>
+                                <p class="text-muted small">Business Analyst</p>
+                            </div>
+                            <span class="badge bg-success">Verified</span>
+                        </div>
+                        <div class="stars mb-3">
+                            <i class="bi bi-star-fill text-warning"></i>
+                            <i class="bi bi-star-fill text-warning"></i>
+                            <i class="bi bi-star-fill text-warning"></i>
+                            <i class="bi bi-star-fill text-warning"></i>
+                            <i class="bi bi-star-fill text-warning"></i>
+                        </div>
+                        <p class="review-text">"Amazing app interface and fantastic food quality. The biryani was aromatic and perfectly cooked!"</p>
+                        <p class="text-muted small">Ordered: Spice Corner • Dec 5, 2025</p>
+                    </div>
+                </div>
+
+                <!-- Review 4 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="review-card p-4">
+                        <div class="d-flex justify-content-between align-items-start mb-3">
+                            <div>
+                                <h6 class="mb-1">Neha Gupta</h6>
+                                <p class="text-muted small">Design Professional</p>
+                            </div>
+                            <span class="badge bg-success">Verified</span>
+                        </div>
+                        <div class="stars mb-3">
+                            <i class="bi bi-star-fill text-warning"></i>
+                            <i class="bi bi-star-fill text-warning"></i>
+                            <i class="bi bi-star-fill text-warning"></i>
+                            <i class="bi bi-star-fill text-warning"></i>
+                            <i class="bi bi-star-fill text-warning"></i>
+                        </div>
+                        <p class="review-text">"Sushi was fresh and beautifully presented. Customer service is exceptional. A+ rating!"</p>
+                        <p class="text-muted small">Ordered: Sushi Master • Dec 4, 2025</p>
+                    </div>
+                </div>
+
+                <!-- Review 5 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="review-card p-4">
+                        <div class="d-flex justify-content-between align-items-start mb-3">
+                            <div>
+                                <h6 class="mb-1">Vikram Sharma</h6>
+                                <p class="text-muted small">Student</p>
+                            </div>
+                            <span class="badge bg-success">Verified</span>
+                        </div>
+                        <div class="stars mb-3">
+                            <i class="bi bi-star-fill text-warning"></i>
+                            <i class="bi bi-star-fill text-warning"></i>
+                            <i class="bi bi-star-fill text-warning"></i>
+                            <i class="bi bi-star-fill text-warning"></i>
+                            <i class="bi bi-star-fill text-warning"></i>
+                        </div>
+                        <p class="review-text">"Great variety of restaurants and dishes. Prices are reasonable, and delivery is always on time!"</p>
+                        <p class="text-muted small">Ordered: Noodle House • Dec 3, 2025</p>
+                    </div>
+                </div>
+
+                <!-- Review 6 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="review-card p-4">
+                        <div class="d-flex justify-content-between align-items-start mb-3">
+                            <div>
+                                <h6 class="mb-1">Divya Reddy</h6>
+                                <p class="text-muted small">Teacher</p>
+                            </div>
+                            <span class="badge bg-success">Verified</span>
+                        </div>
+                        <div class="stars mb-3">
+                            <i class="bi bi-star-fill text-warning"></i>
+                            <i class="bi bi-star-fill text-warning"></i>
+                            <i class="bi bi-star-fill text-warning"></i>
+                            <i class="bi bi-star-fill text-warning"></i>
+                            <i class="bi bi-star-fill text-warning"></i>
+                        </div>
+                        <p class="review-text">"QuickBite made my dinner party amazing! Delivery tracking is real-time and very convenient!"</p>
+                        <p class="text-muted small">Ordered: Cafe Fresh • Dec 2, 2025</p>
+                    </div>
+                </div>
+
+                <!-- Review 7 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="review-card p-4">
+                        <div class="d-flex justify-content-between align-items-start mb-3">
+                            <div>
+                                <h6 class="mb-1">Arjun Malhotra</h6>
+                                <p class="text-muted small">Engineer</p>
+                            </div>
+                            <span class="badge bg-success">Verified</span>
+                        </div>
+                        <div class="stars mb-3">
+                            <i class="bi bi-star-fill text-warning"></i>
+                            <i class="bi bi-star-fill text-warning"></i>
+                            <i class="bi bi-star-fill text-warning"></i>
+                            <i class="bi bi-star-fill text-warning"></i>
+                            <i class="bi bi-star-fill text-warning"></i>
+                        </div>
+                        <p class="review-text">"Excellent food quality and fast delivery every single time. QuickBite is my go-to app!"</p>
+                        <p class="text-muted small">Ordered: Pizza Palace • Dec 1, 2025</p>
+                    </div>
+                </div>
+
+                <!-- Review 8 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="review-card p-4">
+                        <div class="d-flex justify-content-between align-items-start mb-3">
+                            <div>
+                                <h6 class="mb-1">Sneha Patel</h6>
+                                <p class="text-muted small">Freelancer</p>
+                            </div>
+                            <span class="badge bg-success">Verified</span>
+                        </div>
+                        <div class="stars mb-3">
+                            <i class="bi bi-star-fill text-warning"></i>
+                            <i class="bi bi-star-fill text-warning"></i>
+                            <i class="bi bi-star-fill text-warning"></i>
+                            <i class="bi bi-star-fill text-warning"></i>
+                            <i class="bi bi-star-fill text-warning"></i>
+                        </div>
+                        <p class="review-text">"The app is very user-friendly and the promo codes really help save money. Highly satisfied!"</p>
+                        <p class="text-muted small">Ordered: Burger Barn • Nov 30, 2025</p>
+                    </div>
+                </div>
+
+                <!-- Review 9 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="review-card p-4">
+                        <div class="d-flex justify-content-between align-items-start mb-3">
+                            <div>
+                                <h6 class="mb-1">Rohan Verma</h6>
+                                <p class="text-muted small">Consultant</p>
+                            </div>
+                            <span class="badge bg-success">Verified</span>
+                        </div>
+                        <div class="stars mb-3">
+                            <i class="bi bi-star-fill text-warning"></i>
+                            <i class="bi bi-star-fill text-warning"></i>
+                            <i class="bi bi-star-fill text-warning"></i>
+                            <i class="bi bi-star-fill text-warning"></i>
+                            <i class="bi bi-star-half text-warning"></i>
+                        </div>
+                        <p class="review-text">"Good food and reasonable prices. Delivery could be a bit faster, but overall satisfied."</p>
+                        <p class="text-muted small">Ordered: Spice Corner • Nov 29, 2025</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Load More Button -->
+            <div class="text-center mt-5">
+                <button class="btn btn-danger btn-lg">Load More Reviews</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Write Review CTA -->
+    <section class="promo-section py-5" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+        <div class="container text-center text-white">
+            <h2 class="mb-4">Share Your Experience!</h2>
+            <p class="lead mb-4">Have you ordered from QuickBite? We'd love to hear your feedback!</p>
+            <button class="btn btn-light btn-lg" data-bs-toggle="modal" data-bs-target="#reviewModal">Write a Review</button>
+        </div>
+    </section>
+
+    <!-- Review Modal -->
+    <div class="modal fade" id="reviewModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Share Your Review</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="reviewForm">
+                        <div class="mb-3">
+                            <label class="form-label">Your Name</label>
+                            <input type="text" class="form-control" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Email</label>
+                            <input type="email" class="form-control" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Restaurant</label>
+                            <select class="form-control" required>
+                                <option value="">Select a restaurant</option>
+                                <option value="Pizza Palace">Pizza Palace</option>
+                                <option value="Burger Barn">Burger Barn</option>
+                                <option value="Spice Corner">Spice Corner</option>
+                                <option value="Noodle House">Noodle House</option>
+                                <option value="Sushi Master">Sushi Master</option>
+                                <option value="Cafe Fresh">Cafe Fresh</option>
+                            </select>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Rating</label>
+                            <div class="stars" style="font-size: 2rem;">
+                                <i class="bi bi-star-fill text-warning" onclick="setRating(1)" style="cursor: pointer;"></i>
+                                <i class="bi bi-star-fill text-warning" onclick="setRating(2)" style="cursor: pointer;"></i>
+                                <i class="bi bi-star-fill text-warning" onclick="setRating(3)" style="cursor: pointer;"></i>
+                                <i class="bi bi-star-fill text-warning" onclick="setRating(4)" style="cursor: pointer;"></i>
+                                <i class="bi bi-star-fill text-warning" onclick="setRating(5)" style="cursor: pointer;"></i>
+                            </div>
+                            <input type="hidden" id="rating" value="5">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Your Review</label>
+                            <textarea class="form-control" rows="4" placeholder="Share your experience..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-danger w-100">Submit Review</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row mb-4">
+                <div class="col-md-3 mb-4">
+                    <h5 class="mb-3"><i class="bi bi-lightning-charge-fill"></i> QuickBite</h5>
+                    <p>Your favorite food delivery app. Order now and enjoy delicious meals!</p>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <h5 class="mb-3">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="text-white-50">Home</a></li>
+                        <li><a href="menu.html" class="text-white-50">Menu</a></li>
+                        <li><a href="restaurants.html" class="text-white-50">Restaurants</a></li>
+                        <li><a href="reviews.html" class="text-white-50">Reviews</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <h5 class="mb-3">Account</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="login.html" class="text-white-50">Login</a></li>
+                        <li><a href="signup.html" class="text-white-50">Sign Up</a></li>
+                        <li><a href="#" class="text-white-50">Profile</a></li>
+                        <li><a href="#" class="text-white-50">Orders</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <h5 class="mb-3">Follow Us</h5>
+                    <div class="social-icons">
+                        <a href="#" class="text-white-50 me-3"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="text-white-50 me-3"><i class="bi bi-twitter"></i></a>
+                        <a href="#" class="text-white-50 me-3"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="text-white-50"><i class="bi bi-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr>
+            <div class="row">
+                <div class="col-md-6">
+                    <p class="text-white-50">&copy; 2025 QuickBite. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-end">
+                    <a href="#" class="text-white-50 me-3">Privacy Policy</a>
+                    <a href="#" class="text-white-50">Terms & Conditions</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+    <script>
+        function setRating(value) {
+            document.getElementById('rating').value = value;
+        }
+
+        document.getElementById('reviewForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            showAlert('Thank you for your review! It will be published soon.', 'success');
+            this.reset();
+            document.getElementById('rating').value = 5;
+            const modal = bootstrap.Modal.getInstance(document.getElementById('reviewModal'));
+            modal.hide();
+        });
+
+        function showAlert(message, type) {
+            const notification = document.createElement('div');
+            notification.className = `alert alert-${type} alert-dismissible fade show position-fixed`;
+            notification.style.cssText = 'top: 80px; right: 20px; z-index: 1000; min-width: 300px;';
+            notification.innerHTML = `
+                ${message}
+                <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+            `;
+            document.body.appendChild(notification);
+            
+            setTimeout(() => {
+                notification.remove();
+            }, 3000);
+        }
+    </script>
+</body>
+</html>
